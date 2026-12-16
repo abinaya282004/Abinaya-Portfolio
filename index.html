@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abinaya S | Full Stack Developer (MERN)</title>
+  <meta name="description" content="Portfolio of Abinaya S, a MERN stack Full Stack Developer building responsive React front ends and Node.js/Express REST APIs with MongoDB.">
+  <meta name="theme-color" content="#0d0f1a">
+  <!-- Free fonts and icons (Google Fonts + Font Awesome on cdnjs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#home" class="logo" aria-label="Abinaya S, home">Abinaya<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav id="navLinks" class="nav-links" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="hello">Hi, I'm</p>
+          <h1>Abinaya S</h1>
+          <p class="role">Full Stack Developer <span>MERN Stack</span></p>
+          <p class="intro">I build responsive React interfaces and the Node.js and Express APIs behind them. I'm currently a Full Stack Developer at TeztGo, with a BCA degree and a Full Stack (MERN) certification.</p>
+          <div class="btn-row">
+            <a href="#projects" class="btn primary">View My Work</a>
+            <a href="#contact" class="btn ghost">Contact Me</a>
+          </div>
+          <div class="socials">
+            <a href="https://linkedin.com/in/abinaya2807" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin-in"></i></a>
+            <!-- [Add GitHub URL] Replace the # below with your GitHub profile link -->
+            <a href="#" id="githubLink" aria-label="GitHub profile (https://github.com/abinaya282004)" title="[Add GitHub URL]"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:abinaya282004@gmail.com" aria-label="Email Abinaya"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        <!-- Profile photo: save your photo as profile.jpg next to index.html. Initials show until then. -->
+        <div class="photo" aria-label="Profile photo">
+          <span class="initials" aria-hidden="true">AS</span>
+          <img src="profile.jpg" alt="Portrait of Abinaya S" onerror="this.remove()">
+        </div>
+      </div>
+      <div class="wrap stack-strip" aria-label="Core stack">
+        <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <div class="wrap narrow reveal">
+        <h2>About me</h2>
+        <p>I'm a meticulous IT professional who enjoys troubleshooting and innovation. My goal is to improve system reliability, make products easier for people to use, and keep improving how things are built.</p>
+        <p>I completed a Bachelor of Computer Application in 2024 and trained in full stack development with the MERN stack at Brassy Academy. Today I work at TeztGo, building web applications with React.js and connecting them to REST APIs and MongoDB.</p>
+        <p class="meta"><i class="fa-solid fa-language"></i> Languages: Tamil, English</p>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section id="education" class="section alt">
+      <div class="wrap">
+        <h2 class="reveal">Education</h2>
+        <div class="grid two">
+          <article class="card reveal">
+            <i class="fa-solid fa-graduation-cap icon"></i>
+            <h3>Bachelor of Computer Application</h3>
+            <p class="muted">Manonmaniam Sundaranar University</p>
+            <p class="tag-line"><span class="pill">2024</span><span class="pill">CGPA 8.2</span></p>
+          </article>
+          <article class="card reveal">
+            <i class="fa-solid fa-school icon"></i>
+            <h3>Higher Secondary Certificate</h3>
+            <p class="muted">P.L.W.A. Hr. Sec. School</p>
+            <p class="tag-line"><span class="pill">2021</span><span class="pill">84%</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS (only skills listed in the resume) ========== -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Technical skills</h2>
+        <div class="grid three">
+          <article class="card reveal"><h3>Frontend</h3>
+            <ul class="badges"><li><i class="fa-brands fa-html5"></i> HTML</li><li><i class="fa-brands fa-css3-alt"></i> CSS</li><li><i class="fa-brands fa-js"></i> JavaScript</li><li><i class="fa-brands fa-react"></i> React.js</li></ul></article>
+          <article class="card reveal"><h3>Backend</h3>
+            <ul class="badges"><li><i class="fa-brands fa-node-js"></i> Node.js</li><li><i class="fa-solid fa-server"></i> Express.js</li><li><i class="fa-solid fa-plug"></i> RESTful APIs</li></ul></article>
+          <article class="card reveal"><h3>Databases</h3>
+            <ul class="badges"><li><i class="fa-solid fa-leaf"></i> MongoDB</li><li><i class="fa-solid fa-database"></i> MySQL</li></ul></article>
+          <article class="card reveal"><h3>Languages</h3>
+            <ul class="badges"><li><i class="fa-brands fa-js"></i> JavaScript</li></ul></article>
+          <article class="card reveal"><h3>Frameworks and libraries</h3>
+            <ul class="badges"><li><i class="fa-brands fa-react"></i> React.js</li><li><i class="fa-brands fa-bootstrap"></i> Bootstrap</li><li><i class="fa-solid fa-server"></i> Express.js</li></ul></article>
+          <article class="card reveal"><h3>UI libraries</h3>
+            <ul class="badges"><li><i class="fa-solid fa-palette"></i> MUI</li><li><i class="fa-solid fa-swatchbook"></i> Ant Design</li></ul></article>
+          <article class="card reveal"><h3>Tools and platforms</h3>
+            <ul class="badges"><li><i class="fa-brands fa-github"></i> GitHub</li><li><i class="fa-solid fa-key"></i> JWT</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section alt">
+      <div class="wrap narrow">
+        <h2 class="reveal">Experience</h2>
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job-head">
+              <div><h3>Full Stack Developer</h3><p class="muted">TeztGo</p></div>
+              <span class="pill live">Feb 2026 – Present</span>
+            </div>
+            <ul class="list">
+              <li>Developing responsive web applications using React.js, JavaScript, HTML and CSS.</li>
+              <li>Building and integrating REST APIs using Node.js and Express.js.</li>
+              <li>Working with MongoDB for database operations.</li>
+              <li>Debugging, testing and improving application features and performance.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2 class="reveal">Featured projects</h2>
+        <div class="grid three">
+          <article class="card project reveal">
+            <h3>E-commerce website for electronics</h3>
+            <p class="muted">A MERN stack store with separate seller and customer panels.</p>
+            <ul class="list">
+              <li>Built the front end and back end with MongoDB, Express.js, React.js and Node.js.</li>
+              <li>Created custom RESTful APIs for order processing and product management.</li>
+              <li>Designed a responsive product display using MUI cards.</li>
+              <li>Focused on APIs and core UI first, leaving signup and login and secure authentication for later.</li>
+            </ul>
+            <ul class="tech"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>MUI</li><li>JWT</li><li>GitHub</li></ul>
+            <div class="links"><a href="#" class="link-ph">[Add GitHub URL]</a><a href="#" class="link-ph">[Add Live Demo URL]</a></div>
+          </article>
+          <article class="card project reveal">
+            <h3>Movie ticket booking application</h3>
+            <p class="muted">A React booking site with search, filters and a cart.</p>
+            <ul class="list">
+              <li>Added search, filter and add-to-cart features for easy browsing.</li>
+              <li>Retrieved real-time movie data from an API.</li>
+              <li>Integrated Google Login for user authentication.</li>
+              <li>Made the interface responsive on all devices so users can browse, choose and manage reservations.</li>
+            </ul>
+            <ul class="tech"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>JWT</li><li>GitHub</li></ul>
+            <!-- <div class="links"><a href="#" class="link-ph">[Add GitHub URL]</a><a href="#" class="link-ph">[Add Live Demo URL]</a></div> -->
+          </article>
+          <article class="card project reveal">
+            <h3>RideOn page</h3>
+            <p class="muted">A responsive website, first in Bootstrap and then rebuilt in React.</p>
+            <ul class="list">
+              <li>Created the first version with HTML, CSS and Bootstrap 5 and clear, organised navigation.</li>
+              <li>Redesigned it as a React application using a component-based architecture.</li>
+              <li>Improved performance and maintainability with the React rebuild.</li>
+            </ul>
+            <ul class="tech"><li>HTML</li><li>CSS</li><li>Bootstrap 5</li><li>React.js</li></ul>
+            <!-- <div class="links"><a href="#" class="link-ph">[Add GitHub URL]</a><a href="#" class="link-ph">[Add Live Demo URL]</a></div> -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="certifications" class="section alt">
+      <div class="wrap">
+        <h2 class="reveal">Certifications and achievements</h2>
+        <div class="grid three">
+          <article class="card reveal">
+            <i class="fa-solid fa-certificate icon"></i>
+            <h3>Full Stack Development Program (MERN Stack)</h3>
+            <p class="muted">Brassy Academy</p>
+            <ul class="list">
+              <li>Full stack programming with MongoDB, Express, React and Node.js.</li>
+              <li>Architecture and development best practices for scalable, dynamic web apps.</li>
+              <li>Hands-on projects in database administration, front-end design and RESTful APIs.</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <i class="fa-solid fa-keyboard icon"></i>
+            <h3>Typewriting, English Lower</h3>
+            <p class="muted">Tamil Nadu Technical Examination</p>
+            <p>Passed the typewriting examination at the English Lower grade.</p>
+          </article>
+          <article class="card reveal">
+            <i class="fa-solid fa-file-lines icon"></i>
+            <h3>Desktop publishing course</h3>
+            <p class="muted">Sri Paramakalyani College</p>
+            <p>Completed a desktop publishing course.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="wrap grid two contact">
+        <div class="reveal">
+          <h2>Get in touch</h2>
+          <p>I'm open to software developer, web developer, frontend and full stack roles. Send a message and I'll reply by email.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:abinaya282004@gmail.com">abinaya282004@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+917639618689">7639618689</a></li>
+            <li><i class="fa-brands fa-linkedin-in"></i><a href="https://linkedin.com/in/abinaya2807" target="_blank" rel="noopener noreferrer">linkedin.com/in/abinaya2807</a></li>
+          </ul>
+        </div>
+        <form id="contactForm" class="card form reveal" novalidate>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="nameErr"><small class="err" id="nameErr"></small></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="emailErr"><small class="err" id="emailErr"></small></div>
+          <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required aria-describedby="subjectErr"><small class="err" id="subjectErr"></small></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required aria-describedby="messageErr"></textarea><small class="err" id="messageErr"></small></div>
+          <button type="submit" class="btn primary">Send message</button>
+          <p class="status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="note">Note: this static page has no server, so it opens your email app with the message filled in. To receive messages directly, connect the form to a backend or a free form service such as Formspree or Netlify Forms.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Abinaya S. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
